@@ -1,7 +1,7 @@
 # Large Language Models LLMs as Zero Shot Forecasters for Time Series
 
-**Published:** draft
-**Medium:** [https://medium.com/@kyle-t-jones/large-language-models-llms-as-zero-shot-forecasters-for-time-series-046a54144a22](https://medium.com/@kyle-t-jones/large-language-models-llms-as-zero-shot-forecasters-for-time-series-046a54144a22)
+Published: draft
+Medium: [https://medium.com/@kyle-t-jones/large-language-models-llms-as-zero-shot-forecasters-for-time-series-046a54144a22](https://medium.com/@kyle-t-jones/large-language-models-llms-as-zero-shot-forecasters-for-time-series-046a54144a22)
 
 ## About
 
