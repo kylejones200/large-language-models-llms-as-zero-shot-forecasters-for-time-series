@@ -7,6 +7,7 @@ import logging
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+np.random.seed(42)
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(
@@ -17,7 +18,6 @@ logging.basicConfig(
 
 
 # Generate a synthetic time series
-np.random.seed(42)
 time = pd.date_range(start="2023-01-01", periods=50, freq="D")
 values = 100 + 2 * np.arange(50) + np.random.normal(0, 5, 50)
 # Create a DataFrame
