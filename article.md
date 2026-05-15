@@ -1,3 +1,7 @@
+---
+canonical_link: "https://medium.com/p/046a54144a22"
+---
+
 # Large Language Models (LLMs) as Zero-Shot Forecasters for Time Series Large Language Models (LLMs), like GPT-3, GPT-4, and specialized
 variants, are designed for understanding and generating human-like text...
 
@@ -76,4 +80,4 @@ To improve the performance of LLMs in time series tasks:
 ### Key Takeaways
 Using LLMs as zero-shot forecasters offers a novel approach to time series analysis. While not a replacement for traditional models, LLMs excel in tasks requiring flexibility, interpretability, and integration with other workflows.
 
-With frameworks like Time-LLM, the potential of LLMs in time series is only beginning to be explored. Start experimenting today to unlock new possibilities in forecasting and beyond! [View original.](https://medium.com/p/046a54144a22)
+With frameworks like Time-LLM, the potential of LLMs in time series is only beginning to be explored. Start experimenting today to unlock new possibilities in forecasting and beyond!
