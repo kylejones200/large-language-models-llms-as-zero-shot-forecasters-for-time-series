@@ -11,14 +11,7 @@ This chapter introduces the concept of zero-shot forecasting with LLMs, highligh
 
 1. [Zero-Shot Capability: LLMs don't require task-specific training for time series forecasting. They can infer patterns directly from textual representations of data.] 2. [Flexibility: Handle multivariate and irregularly sampled data. Adapt to new domains without retraining.] 3. [Integration: Combine forecasting with other tasks like anomaly detection, classification, or summarization.] 4. [Interpretability: Generate human-readable insights alongside forecasts.]
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
