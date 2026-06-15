@@ -35,9 +35,9 @@ def main():
     logger.info(prompt)
 
     # Load a pre-trained language model
-    llm = pipeline("text-generation", model="gpt-3.5-turbo")
+    llm = pipeline("text-generation", model="gpt2")
     # Generate a prediction
-    response = llm(prompt, max_length=100, num_return_sequences=1)
+    response = llm(prompt, max_new_tokens=50, num_return_sequences=1)
     logger.info("LLM Forecast:")
     logger.info(response[0]["generated_text"])
     # Example output (manually extracted for demonstration purposes)
